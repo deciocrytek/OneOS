@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneOS Pixel</string>
+    <string name="app_subtitle">Non-Root Second Android (DSU)</string>
+
+    <string name="action_refresh">Refresh</string>
+
+    <string name="badge_ready">READY · NO ROOT</string>
+    <string name="badge_in_dsu">DSU ACTIVE</string>
+    <string name="badge_action">1 STEP NEEDED</string>
+    <string name="badge_caution">CHECK NOTES</string>
+    <string name="badge_blocked">NOT READY</string>
+
+    <string name="device_meta_format">%1$s (%2$s) · Android %3$s · Bootloader: %4$s · %5$s free</string>
+
+    <string name="section_builtin_title">Try a Second Android (Built-in Google DSU)</string>
+    <string name="section_builtin_desc">Boot an official Google-signed Android test system temporarily without wiping your phone or rooting. Works even when your bootloader is locked.</string>
+
+    <string name="step1_done">Step 1: Developer Options is already on ✓</string>
+    <string name="step1_todo">Step 1: Turn on Developer Options (tap Build number 7 times)</string>
+    <string name="btn_open_about_phone">Open About Phone</string>
+    <string name="btn_open_dev_options">Open Developer Options</string>
+
+    <string name="step2_desc">Step 2: Open DSU Loader, choose a Google-signed GSI image, wait for the download notification, then tap Restart.</string>
+    <string name="btn_open_dsu_loader">Open DSU Loader</string>
+
+    <string name="step3_return_desc">Step 3 (Coming back): Pull down the notification shade and tap Restart to go back to your normal Pixel system, or Discard to remove the temporary system. A normal phone restart also returns you to stock Pixel.</string>
+
+    <string name="section_checks_title">Your Phone\'s Safety Checks</string>
+
+    <string name="section_custom_title">Custom Android Images (Advanced · No Root)</string>
+    <string name="section_custom_desc">Boot a custom Android GSI (.img or .gz) over USB without rooting. Requires an unlocked bootloader—never attempt on a locked Pixel.</string>
+
+    <string name="btn_pick_image">Choose System Image (.gz or .img)</string>
+    <string name="no_file_picked">No image file chosen yet. Put your downloaded .gz or .img file in Downloads first.</string>
+    <string name="picked_file_format">Selected: %1$s (%2$s estimated system size)</string>
+    <string name="userdata_size_label">Temporary storage for the second Android:</string>
+    <string name="adb_command_placeholder">Pick a system image above to generate the non-root ADB command.</string>
+    <string name="btn_copy_install">Copy ADB Install</string>
+    <string name="btn_copy_reset">Copy Reset / Wipe</string>
+
+    <string name="section_lock_guide_title">Can My Locked Phone Be Rooted?</string>
+    <string name="btn_check_oem_unlock">Check OEM Unlocking Switch</string>
+
+    <string name="hint_tap_build_number">Scroll to the bottom and tap Build number 7 times, then return here.</string>
+    <string name="hint_scroll_dsu_loader">Scroll down inside Developer Options and tap DSU Loader.</string>
+    <string name="hint_check_oem_unlock">Look for "OEM unlocking": if it is grayed out, your phone cannot be unlocked or rooted.</string>
+
+    <string name="toast_refreshed">Device checks refreshed</string>
+    <string name="toast_command_copied">ADB install command copied</string>
+    <string name="toast_reset_copied">DSU reset &amp; wipe commands copied</string>
+</resources>

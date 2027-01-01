@@ -6,6 +6,9 @@
   </picture>
 </p>
 
+> [!NOTE]
+> **Pixel 10 Pro XL Non-Root Fork (`deciocrytek/OneOS`):** This fork adds **OneOS Pixel** (`app-android/pixel-dsu`), a non-root companion app built on Android's official **Dynamic System Updates (DSU)** with bootloader lock safety guards, plus `scripts/pixel-dsu-helper.sh`. See [docs/pixel-10-pro-xl-dsu.md](docs/pixel-10-pro-xl-dsu.md) for setup instructions. Upstream Samsung rooted OneOS remains intact below.
+
 <p align="center">
   <img alt="Status: experimental" src="https://img.shields.io/badge/status-experimental-5B3FCB?style=flat-square&labelColor=2B3445">
   <img alt="Android 17" src="https://img.shields.io/badge/Android-17-1C5FD6?style=flat-square&labelColor=2B3445">

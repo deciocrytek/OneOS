@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Overlapping dual-system rounded squares symbolizing OneOS Pixel DSU -->
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M34,30h26c4.4,0 8,3.6 8,8v26c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V38c0,-4.4 3.6,-8 8,-8z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,36h26c4.4,0 8,3.6 8,8v26c0,4.4 -3.6,8 -8,8H48c-4.4,0 -8,-3.6 -8,-8V44c0,-4.4 3.6,-8 8,-8z" />
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M53,55l8,-8v5h10v6H61v5l-8,-8z" />
+</vector>

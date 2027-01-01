@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_pass_bg">#DCFCE7</color>
+    <color name="status_pass_fg">#166534</color>
+    <color name="status_action_bg">#DBEAFE</color>
+    <color name="status_action_fg">#1E40AF</color>
+    <color name="status_warn_bg">#FEF3C7</color>
+    <color name="status_warn_fg">#92400E</color>
+    <color name="status_block_bg">#FEE2E2</color>
+    <color name="status_block_fg">#991B1B</color>
+    <color name="code_box_bg">#F1F5F9</color>
+    <color name="ic_launcher_bg">#1A73E8</color>
+</resources>

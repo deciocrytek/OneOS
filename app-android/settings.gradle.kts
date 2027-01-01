@@ -43,6 +43,8 @@ rootProject.name = "OneOS"
 include(":app")
 // OneOS inside the guest: "Back to One UI" (guest/build.gradle.kts).
 include(":guest")
+// Pixel non-root Dynamic System Updates (DSU) edition.
+include(":pixel-dsu")
 include(":core:model")
 include(":core:device")
 include(":core:root")
